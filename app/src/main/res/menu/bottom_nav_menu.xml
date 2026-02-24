@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@drawable/ic_home"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/nav_red"
+        android:icon="@drawable/ic_network"
+        android:title="Mi Red" />
+    <item
+        android:id="@+id/nav_yo"
+        android:icon="@drawable/ic_perfil"
+        android:title="Yo" />
+    <item
+        android:id="@+id/navigation_messages"
+        android:icon="@drawable/ic_messages"
+        android:title="Mensajes" />
+</menu>

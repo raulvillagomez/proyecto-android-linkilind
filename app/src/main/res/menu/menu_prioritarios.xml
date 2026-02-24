@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/opcion_otros"
+        android:title="Otros" />
+    <item
+        android:id="@+id/opcion_archivados"
+        android:title="Archivados" />
+    <item
+        android:id="@+id/opcion_no_deseados"
+        android:title="No deseados" />
+</menu>
